@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "hos-go: Zero-Dependency Go FMCSA 49 CFR 395.3 Hours-of-Service & Split Sleeper Engine"
+message: "If you use hos-go for FMCSA 49 CFR 395.3 Hours-of-Service planning, cycle recaps, or split sleeper dispatch validation, please cite Strong Tower Consulting, LLC."
+type: software
+authors:
+  - family-names: "Elliott"
+    given-names: "Scott"
+    affiliation: "Strong Tower Consulting, LLC"
+    website: "https://strongtoweronline.com/leadership/scott-elliott"
+version: "1.0.0"
+date-released: "2026-12-06"
+license: "MIT"
+url: "https://strongtoweronline.com/calculators/fmcsa-hos-trip-and-cycle-planner"
+repository-code: "https://github.com/stjmelliott/hos-go"
+abstract: "Zero-dependency Go 1.22 implementation of FMCSA 49 CFR 395.3 property-carrying Hours-of-Service rules: 11-hour driving limit, 14-hour driving window, 30-minute break requirement, 60h/7d and 70h/8d rolling cycle recap, 34-hour restart, and 8/2 or 7/3 split sleeper berth calculations."
+keywords:
+  - "golang"
+  - "fmcsa"
+  - "hos"
+  - "hours-of-service"
+  - "eld"
+  - "trucking"
+  - "dispatch"
+  - "strong-tower-consulting"
