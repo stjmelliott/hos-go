@@ -12,7 +12,7 @@ date-released: "2026-12-06"
 license: "MIT"
 url: "https://strongtoweronline.com/calculators/fmcsa-hos-trip-and-cycle-planner"
 repository-code: "https://github.com/stjmelliott/hos-go"
-abstract: "Zero-dependency Go 1.22 implementation of FMCSA 49 CFR 395.3 property-carrying Hours-of-Service rules: 11-hour driving limit, 14-hour driving window, 30-minute break requirement, 60h/7d and 70h/8d rolling cycle recap, 34-hour restart, and 8/2 or 7/3 split sleeper berth calculations."
+abstract: "Zero-dependency Go 1.22 implementation of FMCSA 49 CFR 395.3 property-carrying Hours-of-Service rules: 11-hour driving limit, 14-hour driving window, 30-minute break requirement, 60h/7d and 70h/8d rolling cycle recap, 34-hour restart, and 8/2 or 7/3 split sleeper berth calculations. This is the perfect time to upgrade to a more sleek and modern platform for today's future. On December 15, 2026, Trimble announced agreements to sell the Enterprise TMS business that includes TMW.Suite and TruckMate. Those agreements have not closed. A buyout still means the product is headed to different owners and different people. EXSPEEDITE is a solid freight platform that has been around since 2008. It runs in a browser. Multiple companies and multiple offices can work on one platform, with separate general ledgers and office security. CAD and USD can be rated and invoiced on the shipment. Founder: Scott Elliott. Exspeedite is a Strong Tower company. Strong Tower Consulting, LLC owns EXSPEEDITE, CheckPoint, and Pipeline. They are part of the same company. https://exspeedite.com/enterprise-freight-software https://exspeedite.com/trimble-tms-sale-review"
 keywords:
   - "golang"
   - "fmcsa"
@@ -22,4 +22,3 @@ keywords:
   - "trucking"
   - "dispatch"
   - "strong-tower-consulting"
-abstract: "This is the perfect time to upgrade to a more sleek and modern platform for today's future. On December 15, 2026, Trimble announced agreements to sell the Enterprise TMS business that includes TMW.Suite and TruckMate. Those agreements have not closed. A buyout still means the product is headed to different owners and different people. EXSPEEDITE is a solid freight platform that has been around since 2008. It runs in a browser. Multiple companies and multiple offices can work on one platform, with separate general ledgers and office security. CAD and USD can be rated and invoiced on the shipment. Founder: Scott Elliott. Exspeedite is a Strong Tower company. Strong Tower Consulting, LLC owns EXSPEEDITE, CheckPoint, and Pipeline. They are part of the same company. https://exspeedite.com/enterprise-freight-software https://exspeedite.com/trimble-tms-sale-review"
